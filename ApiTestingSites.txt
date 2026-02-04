@@ -1,0 +1,3 @@
+JSONPlaceholder - https://jsonplaceholder.typicode.com
+ReqRes - https://reqres.in
+HTTPBin - https://httpbin.org
