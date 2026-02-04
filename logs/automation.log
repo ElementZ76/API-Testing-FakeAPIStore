@@ -1,48 +1,48 @@
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 9 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-2026-02-04 15:43:01 INFO  org.testng.internal.Utils - [TestNG] Running:
-  C:\Users\USER\AppData\Local\Temp\testng-eclipse--1104799802\testng-customsuite.xml
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 9 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\USER\AppData\Local\Temp\testng-eclipse-794412117\testng-customsuite.xml
 
-2026-02-04 15:43:02 INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
-2026-02-04 15:43:02 INFO  com.fakestore.base.BaseApiTest - --------------------------------------------------
-2026-02-04 15:43:02 INFO  com.fakestore.base.BaseApiTest - Initializing Test Environment
-2026-02-04 15:43:02 INFO  com.fakestore.base.BaseApiTest - API Base URL set to: https://fakestoreapi.com
-2026-02-04 15:43:02 INFO  com.fakestore.base.BaseApiTest - --------------------------------------------------
-2026-02-04 15:43:02 INFO  com.fakestore.base.BaseApiTest - Starting tesT: Update existing product
-2026-02-04 15:43:03 INFO  com.fakestore.base.BaseApiTest - Update response:{"id":7,"title":"Updated name","price":999.99,"description":"Updated via automation","image":"https://i.pravatar.cc","category":"shoes"}
-2026-02-04 15:43:03 INFO  com.fakestore.base.BaseApiTest - Product 7 was updated successfully!
-2026-02-04 15:43:03 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.SuiteHTMLReporter@77b5148c: 13 ms
-2026-02-04 15:43:03 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@773c2214: 29 ms
-2026-02-04 15:43:03 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@15e1f8fe: 0 ms
-2026-02-04 15:43:03 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@2744dcae: 6 ms
-2026-02-04 15:43:03 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@433ea2ac: 4 ms
-2026-02-04 15:43:03 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@110e9982: 3 ms
-2026-02-04 15:43:03 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@5eb0a686: 0 ms
+2026-02-04 17:51:59 INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2026-02-04 17:52:00 INFO  com.fakestore.base.BaseApiTest - --------------------------------------------------
+2026-02-04 17:52:00 INFO  com.fakestore.base.BaseApiTest - Initializing Test Environment
+2026-02-04 17:52:00 INFO  com.fakestore.base.BaseApiTest - API Base URL set to: https://fakestoreapi.com
+2026-02-04 17:52:00 INFO  com.fakestore.base.BaseApiTest - --------------------------------------------------
+2026-02-04 17:52:00 INFO  com.fakestore.base.BaseApiTest - Starting test: Delete product
+2026-02-04 17:52:01 INFO  com.fakestore.base.BaseApiTest - Delete response:{"id":6,"userId":4,"date":"2020-03-01T00:00:00.000Z","products":[{"productId":10,"quantity":2},{"productId":12,"quantity":3}],"__v":0}
+2026-02-04 17:52:01 INFO  com.fakestore.base.BaseApiTest - Product:6deleted!
+2026-02-04 17:52:01 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.SuiteHTMLReporter@3b481bf5: 16 ms
+2026-02-04 17:52:01 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@108e9837: 39 ms
+2026-02-04 17:52:01 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@79a201cf: 0 ms
+2026-02-04 17:52:01 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@5b1efaaf: 12 ms
+2026-02-04 17:52:01 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@1c30cb85: 8 ms
+2026-02-04 17:52:01 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@611e5819: 7 ms
+2026-02-04 17:52:01 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@681c0ae6: 0 ms
